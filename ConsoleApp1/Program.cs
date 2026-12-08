@@ -51,3 +51,56 @@ else
     Console.WriteLine("error");
 }
 #endregion
+//------------------------------------------------------------------------------
+//tamrin.3
+Console.WriteLine("shomareye mah ra vared konid: ");
+var shomareyemah0 = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("shomareye roz ra vared konid: ");
+var shomareyeroz = Convert.ToInt32(Console.ReadLine());
+if (shomareyemah0 == 1)
+{
+    
+}
+else if (shomareyemah0 == 2)
+{
+
+}
+else if (shomareyemah0 == 3)
+{
+
+}
+else if (shomareyemah0 == 4)
+{
+
+}
+else if (shomareyemah0 == 5)
+{
+
+}
+else if (shomareyemah0 == 6)
+{
+
+}
+else if (shomareyemah0 == 7)
+{
+
+}
+else if (shomareyemah0 == 8)
+{
+
+}
+else if (shomareyemah0 == 9)
+{
+
+}
+else if (shomareyemah0 == 10)
+{
+}
+else if (shomareyemah0 == 11)
+{
+
+}
+else if (shomareyemah0 == 12)
+{
+
+}
